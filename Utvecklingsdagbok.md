@@ -1,3 +1,17 @@
+# 2019-02-28
+
+## Vad har jag gjort idag
+
+jag har försökt bygga upp registrerings sidan men misslyckats.
+
+## vilka problem
+
+vet inte har jag ska skriva min kod eller hur SQLite fungerar då jag glömmer allt jag lär mig.
+
+## Vad ska jag göra nästa gång
+
+Fortsätta med denna desperata kampen som troligen inte kommer ge något resultat.
+
 # 2019-02-07
 
 ## Vad har jag gjort idag
