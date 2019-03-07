@@ -1,3 +1,13 @@
+# 2019-03-07
+
+## Vad har jag gjort idag
+
+inget har blivit gjort idag 
+
+## Vilka problem
+
+## vad ska jag göra
+
 # 2019-02-28
 
 ## Vad har jag gjort idag
