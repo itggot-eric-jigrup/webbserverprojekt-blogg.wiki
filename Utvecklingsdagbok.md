@@ -1,3 +1,17 @@
+# 2019-03-14
+
+## Vad har jag gjort
+
+jag har förökt lära mig saker om kodning
+
+## Vilka problem
+
+komma på ett slutprojekt
+
+## Vad ska jag göra till nästa gång
+
+börja på slutprojektet
+
 # 2019-03-07
 
 ## Vad har jag gjort idag
